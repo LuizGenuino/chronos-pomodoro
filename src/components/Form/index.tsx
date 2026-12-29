@@ -5,7 +5,7 @@ export default function Form() {
   return (
     <form className={styles.form}>
       <div className={styles.formRow}>
-        <Input />
+        <Input id='task' label='Task' />
       </div>
       <div className={styles.formRow}>
         <p>Lorem ipsum dolor sit amet.</p>
