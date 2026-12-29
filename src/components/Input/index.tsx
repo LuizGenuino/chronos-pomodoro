@@ -1,7 +1,7 @@
 import styles from './styles.module.css';
 
 type InputProps = React.ComponentProps<'input'> & {
-  label?: string;
+  label: string;
   id: string;
 };
 
