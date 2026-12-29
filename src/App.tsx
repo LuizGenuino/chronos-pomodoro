@@ -1,7 +1,15 @@
+import { TimerIcon } from 'lucide-react';
+import Heading from './components/Heading';
+
 function App() {
   return (
     <>
-      <h1>Ola Mundo</h1>
+      <Heading>
+        Ola Mundo
+        <button>
+          <TimerIcon />
+        </button>
+      </Heading>
       <p>
         Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reiciendis
         blanditiis quo tenetur possimus neque illum sint ipsum sunt fuga
