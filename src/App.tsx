@@ -1,9 +1,15 @@
 import Container from './components/Container';
+import Heading from './components/Heading';
+import Logo from './components/Logo';
 
 function App() {
   return (
     <>
       <Container>
+        <Logo />
+      </Container>
+      <Container>
+        <Heading>Ola Mundo</Heading>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero, pariatur?
         Aliquam sint sunt repellendus facilis impedit veniam, sed laborum?
         Quisquam illum delectus vero nulla quasi illo reiciendis debitis dolores
