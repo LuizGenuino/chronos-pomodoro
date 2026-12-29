@@ -13,7 +13,7 @@ export default function Input({ label, id, ...props }: InputProps) {
           {label}
         </label>
       )}
-      <input type='text' id={id} className={styles.input} {...props} />
+      <input id={id} className={styles.input} {...props} />
     </>
   );
 }

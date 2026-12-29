@@ -1,3 +1,5 @@
+import { PlayCircleIcon } from 'lucide-react';
+import Button from '../Button';
 import Cycles from '../Cycles';
 import Input from '../Input';
 import styles from './styles.module.css';
@@ -15,7 +17,7 @@ export default function Form() {
         <Cycles />
       </div>
       <div className={styles.formRow}>
-        <button>Enviar</button>
+        <Button icon={<PlayCircleIcon />} color='green' />
       </div>
     </form>
   );
