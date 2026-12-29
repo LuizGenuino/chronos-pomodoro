@@ -1,0 +1,12 @@
+.container-fluid {
+    background: transparent;
+}
+
+.container {
+    max-width: 98rem;
+    margin: 0 auto;
+}
+
+.content {
+    padding: 3.2rem;
+}
